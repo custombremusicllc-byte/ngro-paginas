@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /daily-brief/template/
+
+Sitemap: https://ngro.store/sitemap.xml

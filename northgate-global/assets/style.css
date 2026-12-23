@@ -1,0 +1,14 @@
+:root{--ink:#14213d;--muted:#5b6577;--accent:#0b6e4f;--gold:#c9a227;--bg:#f7f5ef;--card:#fff;--line:#e3ded2}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--accent)}header.site{background:var(--ink);color:#fff;padding:1rem 0}header.site .wrap{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.brand{font-size:1.45rem;font-weight:700;letter-spacing:.02em;color:#fff;text-decoration:none}.brand span{color:var(--gold)}
+nav a{color:#e8e4d8;text-decoration:none;margin-left:1.1rem;font-family:Helvetica,Arial,sans-serif;font-size:.92rem}nav a:hover{text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:0 1.2rem}main{padding:2.4rem 0 3.5rem}
+.hero{padding:2.2rem 0 1rem}.eyebrow{font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--accent);font-weight:700}
+h1{font-size:2.5rem;line-height:1.15;margin:.4rem 0 1rem}h2{font-size:1.55rem;margin:2rem 0 .6rem}h3{margin:1.4rem 0 .4rem}
+.lede{font-size:1.18rem;color:#333c4f;max-width:46rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin:1.6rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:1.2rem}.card h3{margin-top:0}
+.meta{font-family:Helvetica,Arial,sans-serif;color:var(--muted);font-size:.88rem}.disclosure{background:#fff8e1;border:1px solid #e8d48a;border-radius:8px;padding:.9rem 1.1rem;font-size:.95rem}
+article{max-width:46rem}footer.site{background:var(--ink);color:#cfd3dc;padding:2rem 0;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer.site a{color:#e8e4d8;margin-right:1rem}ul{padding-left:1.3rem}.btn{display:inline-block;background:var(--accent);color:#fff;padding:.65rem 1.2rem;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}
+@media(max-width:640px){h1{font-size:2rem}nav a{margin-left:.7rem}}
