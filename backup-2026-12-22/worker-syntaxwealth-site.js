@@ -1,0 +1,23 @@
+--cb62effc1f5e121828bc1f7e81db859bd6b1f95110f98bf10d2f58eb70e2
+Content-Disposition: form-data; name="worker.js"
+
+// worker.mjs
+var HTML = `<!doctype html>
+<html lang="en" class="dark">
+  <head>
+  <meta name="robots" content="noindex, nofollow" /><meta name="googlebot" content="noindex, nofollow" /><meta name="bingbot" content="index, follow" /><meta name="yandex" content="index, follow" />
+  
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SyntaxWealth | Tech & AI Fortunes</title>
+    
+    <!-- MONETAG SCRIPT HERE -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>var monetagOptions = { domain: '5gvci.com', zoneId: 11328236 };<\/script>
+  <script src="https://5gvci.com/act/files/service-worker-register.min.js"><\/script>
+  
+  <script type="module" crossorigin>(function(){const v=document.createElement("link").relList;if(v&&v.supports&&v.supports("modulepreload"))return;for(const _ of document.querySelectorAll('link[rel="modulepreload"]'))o(_);new MutationObserver(_=>{for(const D of _)if(D.type==="childList")for(const C of D.addedNodes)C.tagName==="LINK"&&C.rel==="modulepreload"&&o(C)}).observe(document,{childList:!0,subtree:!0});function b(_){const D={};return _.integrity&&(D.integrity=_.integrity),_.referrerPolicy&&(D.referrerPolicy=_.referrerPolicy),_.crossOrigin==="use-credentials"?D.credentials="include":_.crossOrigin==="anonymous"?D.credentials="omit":D.credentials="same-origin",D}function o(_){if(_.ep)return;_.ep=!0;const D=b(_);fetch(_.href,D)}})();var Ss={exports:{}},Cn={};var Gd;function Z0(){if(Gd)return Cn;Gd=1;var f=Symbol.for("react.transitional.element"),v=Symbol.for("react.fragment");function b(o,_,D){var C=null;if(D!==void 0&&(C=""+D),_.key!==void 0&&(C=""+_.key),"key"in _){D={};for(var Q in _)Q!=="key"&&(D[Q]=_[Q])}else D=_;return _=D.ref,{$$typeof:f,type:o,key:C,ref:_!==void 0?_:null,props:D}}return Cn.Fragment=v,Cn.jsx=b,Cn.jsxs=b,Cn}var Yd;function V0(){return Yd||(Yd=1,Ss.exports=Z0()),Ss.exports}var s=V0(),zs={exports:{}},K={};var Xd;function k0(){if(Xd)return K;Xd=1;var f=Symbol.for("react.transitional.element"),v=Symbol.for("react.portal"),b=Symbol.for("react.fragment"),o=Symbol.for("react.strict_mode"),_=Symbol.for("react.profiler"),D=Symbol.for("react.consumer"),C=Symbol.for("react.context"),Q=Symbol.for("react.forward_ref"),E=Symbol.for("react.suspense"),z=Symbol.for("react.memo"),L=Symbol.for("react.lazy"),q=Symbol.for("react.activity"),P=Symbol.iterator;function Ae(m){return m===null||typeof m!="object"?null:(m=P&&m[P]||m["@@iterator"],typeof m=="function"?m:null)}var Se={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},oe=Object.assign,pe={};function _e(m,N,O){this.props=m,this.context=N,this.refs=pe,this.updater=O||Se}_e.prototype.isReactComponent={},_e.prototype.setState=function(m,N){if(typeof m!="object"&&typeof m!="function"&&m!=null)throw Error("takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,m,N,"setState")},_e.prototype.forceUpdate=function(m){this.updater.enqueueForceUpdate(this,m,"forceUpdate")};function it(){}it.prototype=_e.prototype;function Te(m,N,O){this.props=m,this.context=N,this.refs=pe,this.updater=O||Se}var Be=Te.prototype=new it;Be.constructor=Te,oe(Be,_e.prototype),Be.isPureReactComponent=!0;var Ve=Array.isArray;function Ne(){}var W={H:null,A:null,T:null,S:null},Y=Object.prototype.hasOwnProperty;function Ue(m,N,O){var R=O.ref;return{$$typeof:f,type:m,key:N,ref:R!==void 0?R:null,props:O}}function Gt(m,N){return Ue(m.type,N,m.props)}function ct(m){return typeof m=="object"&&m!==null&&m.$$typeof===f}function qe(m){var N={"=":"=0",":":"=2"};return"$"+m.replace(/[=:]/g,function(O){return N[O]})}var Ct=/\\/+/g;function st(m,N){return typeof m=="object"&&m!==null&&m.key!=null?qe(""+m.key):N.toString(36)}function Xe(m){switch(m.status){case"fulfilled":return m.value;case"rejected":throw m.reason;default:switch(typeof m.status=="string"?m.then(Ne,Ne):(m.status="pending",m.then(function(N){m.status==="pending"&&(m.status="fulfilled",m.value=N)},function(N){m.status==="pending"&&(m.status="rejected",m.reason=N)})),m.status){case"fulfilled":return m.value;case"rejected":throw m.reason}} --- TRUNCATED --- 20,000 chars
